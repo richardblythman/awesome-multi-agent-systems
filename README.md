@@ -160,3 +160,4 @@ A curated list of awesome resources, libraries, frameworks, and tools for genera
 * More Agents Is All You Need ([Paper](https://arxiv.org/abs/2402.05120))
 * Mindstorms in Natural Language-Based Societies of Mind ([Paper](https://arxiv.org/abs/2305.17066))
 * Internet of Agents: Weaving a Web of Heterogeneous Agents for Collaborative Intelligence ([Paper](https://arxiv.org/abs/2407.07061))
+* CoWorker Protocol: Peer-to-peer agent collaboration over XMTP with encrypted messaging, schema-based skill sharing, and revocable trust ([Code](https://github.com/ZiwayZhao/agent-coworker))
