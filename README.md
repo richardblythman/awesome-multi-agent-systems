@@ -16,6 +16,7 @@ A curated list of awesome resources, libraries, frameworks, and tools for genera
 * Agentic Retrieval-Augmented Generation for Time Series Analysis ([Paper](https://arxiv.org/abs/2408.14484))
 * Wisdom of the Silicon Crowd: LLM Ensemble Prediction Capabilities Rival Human Crowd Accuracy ([Paper](https://arxiv.org/abs/2402.19379))
 * FinCon: A Synthesized LLM Multi-Agent System with Conceptual Verbal Reinforcement for Enhanced Financial Decision Making
+* TradingAgents-Pro: Verified Multi-Agent Trading Framework ([Code](https://github.com/Veroq-ai/TradingAgents-Pro)) — 18-agent trading pipeline with runtime per-claim fact-checking (confidence scores, evidence chains, bias detection, contradiction detection, forward predictions with invalidation criteria). Apache-2.0 fork of [TradingAgents](https://github.com/TauricResearch/TradingAgents).
 * InvestESG: A multi-agent reinforcement learning benchmark for studying climate investment as a social dilemma
 
 ## Social
