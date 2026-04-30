@@ -30,6 +30,7 @@ A curated list of awesome resources, libraries, frameworks, and tools for genera
 * Simulating Family Conversations using LLMs: Demonstration of Parenting Styles ([Paper](https://arxiv.org/abs/2403.06144))
 * Y Social: an LLM-powered Social Media Digital Twin ([Paper](https://arxiv.org/abs/2408.00818))
 * OASIS: Open Agent Social Interaction Simulations with One Million Agents
+* MiroShark: Universal Swarm Intelligence Engine — drop-in scenarios spawn hundreds of grounded LLM agents reacting hour-by-hour on simulated Twitter, Reddit, and a prediction market, with counterfactual branching and per-agent MCP tool calling ([Code](https://github.com/aaronjmars/MiroShark))
 
 ## Science
 
