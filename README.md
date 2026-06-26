@@ -48,6 +48,8 @@ A curated list of awesome resources, libraries, frameworks, and tools for genera
 
 ## Software Development
 
+- [Loopy](https://github.com/arjunkshah/loopy) - Kanban-based agent operating system orchestrating dozens of coding-agent CLIs with complexity-aware routing, named subagents, and verifiable execution receipts. Local-first, open-source.
+
 * MAGIS: LLM-Based Multi-Agent Framework for GitHub Issue Resolution ([Paper](https://arxiv.org/pdf/2403.17927))
 
 ## Health
