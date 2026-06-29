@@ -48,7 +48,8 @@ A curated list of awesome resources, libraries, frameworks, and tools for genera
 
 ## Software Development
 
-* MAGIS: LLM-Based Multi-Agent Framework for GitHub Issue Resolution ([Paper](https://arxiv.org/pdf/2403.17927))
+* MAGIS: LLM-Based Multi-Agent Framework for GitHub Issue Resolution
+- [SuperCompress](https://supercompress.vercel.app) - Learned prompt compression that reduces LLM token costs by ~65%. Ideal for multi-agent systems with accumulating context. Open-source (MIT). ([Paper](https://arxiv.org/pdf/2403.17927))
 
 ## Health
 
