@@ -133,6 +133,8 @@ A curated list of awesome resources, libraries, frameworks, and tools for genera
 
 ## Urban Planning
 
+* CityReal: Human-Aligned Urban Behavior and City Dynamics Simulation with Large-Scale LLM Agents ([Paper](https://arxiv.org/abs/2608.16897))
+
 * Urban Generative Intelligence (UGI): A Foundational Platform for Agents in Embodied City Environment ([Paper](https://arxiv.org/abs/2312.11813))
 * Large Language Model for Participatory Urban Planning ([Paper](https://arxiv.org/pdf/2402.17161))
 * Simulating Public Administration Crisis: A Novel Generative Agent-Based Simulation System to Lower Technology Barriers in Social Science Research ([Paper](https://arxiv.org/pdf/2311.06957))
